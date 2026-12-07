@@ -45,7 +45,7 @@ Every command execution passes through centralized checks in `messageCreate` bef
 1. Clone the repository:
    ```bash
    git clone https://github.com/ilaichii/Azure
-   cd Azure-Bot
+   cd Azure
    ```
 
 2. Install dependencies:
