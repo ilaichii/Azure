@@ -1,0 +1,7 @@
+{
+    "prefix": "YOUR BOT PREFIX",
+    "token": "YOUR DISCORD BOT TOKEN",
+    "owners": ["YOUR ACCOUNT ID"],
+    "defaultPerms": ["SEND_MESSAGES", "VIEW_CHANNEL"],
+    "AME_API": "YOUR AME API KEY"
+}

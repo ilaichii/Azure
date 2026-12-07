@@ -1,0 +1,7 @@
+node_modules/
+config.json
+.env
+.DS_Store
+src/config/*
+.eslintrc.json
+package-lock.json

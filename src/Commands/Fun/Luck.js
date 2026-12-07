@@ -1,0 +1,42 @@
+const { MessageEmbed } = require('discord.js')
+const Command = require('../../Structures/Command');
+const emotes = require('../../config/emotes.json');
+
+module.exports = class extends Command {
+	
+    constructor(...args) {
+        super(...args, {
+            description: 'Shows the Gaming Rate of the provided user.',
+            category: `[${emotes.fun}] • Fun:`,
+            botPerms: ['SEND_MESSAGES']
+        });
+    }
+
+    async run(message, args) {
+        let member = message.mentions.members.first() || message.guild.members.cache.get(args[0]) || message.member
+        try {
+        const epicgamer = Math.floor(Math.random() * 1000);
+        const Gen = [
+            `**Name:** <@${member.id}>`,
+            `**Luck:** __${epicgamer}%__ Luck.`
+        ].join('\n');
+        
+        const embed = new MessageEmbed()
+        .setColor('#00E5FF')
+        .addField('\`🍀\` Luck.exe!', `${Gen}`)
+        .setTimestamp()
+        .setFooter(this.client.user.username, this.client.user.displayAvatarURL({ dynamic: true, size: 512 }));
+        message.channel.send({ embeds: [embed] });
+
+    } catch (e) {
+        const errorembed = new MessageEmbed()
+        .setTitle('Error!')
+		.setColor('#FFCC00')
+		.setDescription('\`🛑\` An Unknown Error Occured.')
+		.addField('Error', `\`\`\`${e.message}\`\`\``, false)
+		.setTimestamp()
+        .setFooter(this.client.user.username, this.client.user.displayAvatarURL({ dynamic: true, size: 512 }));
+        message.channel.send({ embeds: [errorembed] });
+}
+    }
+}
