@@ -13,6 +13,9 @@ A multi-purpose Discord bot built with Node.js and `discord.js` v13, featuring *
 - **Production Scale:** Supported **33 Discord servers** and **78,000+ users**.
 - **90 Modular Commands:** Organized cleanly across 8 categories with alias support, argument checks, and per-user cooldowns.
 - **Zero-Crash Error Handling:** Graceful embed-based feedback for invalid inputs, missing targets, failed external requests, and permission issues.
+- **Invite Azure:**
+
+  [![Invite Azure Bot](https://img.shields.io/badge/Invite%20Bot-Add%20to%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=809381341770678303&scope=bot&permissions=2081422591)
 
 ## Key Features
 
