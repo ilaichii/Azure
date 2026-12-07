@@ -2,7 +2,7 @@
 
 ![Discord.js](https://img.shields.io/badge/discord.js-v13-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-16%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Scale](https://img.shields.io/badge/Scale-33%20Servers%20%7C%2078%2C000%2B%20Users-00D9AD?style=for-the-badge)
+![Scale](https://img.shields.io/badge/Scale-33%20Servers%20%7C%2078%2C000%2B%20Users-0D9488?style=for-the-badge)
 ![Commands](https://img.shields.io/badge/Commands-90-FFCC00?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
